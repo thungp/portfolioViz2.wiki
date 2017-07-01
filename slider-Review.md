@@ -17,7 +17,7 @@ May need to fork code and apply to make it work.
 
 2. Implementation 2 Review [ref (b)]
 Pro:
-a) From Mike Mostock.
+a) From Mike Bostock (implementer of D3)
 b) Based on d3.v4
 
 Con:
