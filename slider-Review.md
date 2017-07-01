@@ -1,8 +1,8 @@
 Ref:
-(a) Implementation 1: http://thematicmapping.org/playground/d3/d3.slider/
-(b) Implementation 2: https://bl.ocks.org/mbostock/6499018
-(c) Implementation 3: http://sujeetsr.github.io/d3.slider/
-(d) http://softeng.oicr.on.ca/jeffrey_burt/2017/01/16/d3-brush/  (D3 to D4) defensive coding strategies.
+* (a) Implementation 1: http://thematicmapping.org/playground/d3/d3.slider/
+* (b) Implementation 2: https://bl.ocks.org/mbostock/6499018
+* (c) Implementation 3: http://sujeetsr.github.io/d3.slider/
+* (d) http://softeng.oicr.on.ca/jeffrey_burt/2017/01/16/d3-brush/  (D3 to D4) defensive coding strategies.
 
 
 1. Implementation 1 Review [ref (a)]
