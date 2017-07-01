@@ -11,6 +11,7 @@ a) visually looks good.
 
 Con:
 a) Found reference to d3v3.  May need to modify to make it work with d3v4 which is what we are currently using. 
+b) Attempted example, with #slider6, and get TypeError d3.rebind is not a function in d3.sldier.jss:422
 
 code currently depends on d3. 
 May need to fork code and apply to make it work.
