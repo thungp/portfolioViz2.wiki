@@ -25,3 +25,6 @@ Con:
 a) Implementation looks like it could use some wrapping into a more simplied api.
 
 3. Implementation 3 Review [ref (c)]
+Pro:
+con:
+a) based on d3.v3
